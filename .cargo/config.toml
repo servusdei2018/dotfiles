@@ -1,0 +1,6 @@
+[build]
+rustc-wrapper = "/opt/homebrew/bin/sccache"
+
+[profile.dev]
+debug = "line-tables-only"
+split-debuginfo = "unpacked"
